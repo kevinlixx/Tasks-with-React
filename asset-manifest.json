@@ -1,0 +1,15 @@
+{
+  "files": {
+    "main.css": "/Tasks-with-React/static/css/main.d88c5af1.css",
+    "main.js": "/Tasks-with-React/static/js/main.c401d110.js",
+    "index.html": "/Tasks-with-React/index.html",
+    "static/media/delete.svg": "/Tasks-with-React/static/media/delete.7018c4465589031bd51c8efbe21df9ca.svg",
+    "static/media/check.svg": "/Tasks-with-React/static/media/check.e9a948bba52a34123d2ed7aeda0ea495.svg",
+    "main.d88c5af1.css.map": "/Tasks-with-React/static/css/main.d88c5af1.css.map",
+    "main.c401d110.js.map": "/Tasks-with-React/static/js/main.c401d110.js.map"
+  },
+  "entrypoints": [
+    "static/css/main.d88c5af1.css",
+    "static/js/main.c401d110.js"
+  ]
+}
